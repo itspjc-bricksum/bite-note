@@ -1,0 +1,32 @@
+{
+  "name": "bite-note",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-08-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "workers_dev": true,
+  "preview_urls": false,
+  "ratelimits": [
+    {
+      "name": "LOGIN_LIMIT",
+      "namespace_id": "97821508",
+      "simple": {
+        "limit": 5,
+        "period": 60
+      }
+    }
+  ],
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "bite-note",
+      "database_id": "__D1_ID__"
+    }
+  ]
+}
